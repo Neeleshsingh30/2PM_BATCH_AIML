@@ -1,12 +1,5 @@
 # Python: Exception and File Handling
 
-## Basic to Intermediate Guide (Hinglish)
-
-Is README mein Python ke **Text File Handling** aur **Exception
-Handling** concepts ko basics se examples ke through samjhaya gaya hai.
-
-------------------------------------------------------------------------
-
 # Part 1: File Handling
 
 ## 1. File Handling kya hota hai?
