@@ -1,4 +1,4 @@
-# NumPy for Data Analysis -- Complete Hinglish Guide
+# NumPy for Data Analysis
 
 ## 1. Introduction to Data Analysis
 
