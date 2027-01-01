@@ -1,6 +1,6 @@
 
 
-# Python Pandas – Complete Learning Guide (Hinglish)
+# Python Pandas 
 
 ## 1. Introduction to Pandas
 
